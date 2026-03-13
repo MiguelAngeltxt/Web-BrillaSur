@@ -1,0 +1,58 @@
+main {
+  height: calc(100vh - 80px);
+}
+.main-title {
+  font-size: 9rem;
+  color: var(--color-2);
+}
+
+.main-subtitle {
+  color: var(--color-1);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.carousel-container {
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+
+  animation: scrollCards 120s linear infinite;
+}
+
+@keyframes scrollCards {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.card {
+  width: 20rem;
+  background-color: rgba(0, 0, 0, 0.9);
+  color: var(--color-1);
+  flex-shrink: 0;
+}
+
+.card-img {
+  background: transparent;
+  width: 6rem;
+}
+
+.card-img-2 {
+  background: transparent;
+  width: 5rem;
+}
+
+.card-author h4 {
+  letter-spacing: 1.2px;
+  color: var(--color-2);
+}

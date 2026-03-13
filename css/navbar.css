@@ -1,0 +1,21 @@
+.navbar {
+    background-color: rgba(0, 0, 0, 0.9);
+    color: var(--color-1);
+}
+
+.logo {
+    width: 4rem;
+}
+
+.logo-title{
+    color: var(--color-2);
+}
+
+.links {
+    width: 50%;
+}
+
+.cotiza{
+    background-color: var(--color-2);
+    color: var(--color-8)
+}

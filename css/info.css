@@ -1,0 +1,18 @@
+.info-section {
+  color: var(--color-1);
+  width: 95%;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.info-container {
+  width: 100%;
+}
+
+.card-info {
+  background-color: rgba(77, 77, 77, 0.2);
+  width: 25%;
+}
+
+.icon {
+  background-color: rgba(77, 77, 77, 0.2);
+}
